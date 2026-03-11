@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --safety-orange: #FF6B00;
+    --navy-blue: #0B3D91;
+    --charcoal: #2D2D2D;
+  }
+
+  body {
+    @apply font-sans text-body text-charcoal;
+  }
+
+  h1 {
+    @apply text-display font-extrabold text-charcoal;
+  }
+
+  h2 {
+    @apply text-heading-xl font-bold text-charcoal;
+  }
+
+  h3 {
+    @apply text-heading-lg font-bold text-charcoal;
+  }
+
+  h4 {
+    @apply text-heading-md font-semibold text-charcoal;
+  }
+
+  h5 {
+    @apply text-heading-sm font-semibold text-charcoal;
+  }
+}
+
+@layer components {
+  /* Orange CTA Button */
+  .btn-cta {
+    @apply bg-safety-orange text-white font-bold px-8 py-4 rounded-sm transition-all duration-300 hover:bg-orange-600 hover:shadow-lg;
+  }
+
+  /* Outlined CTA */
+  .btn-outline {
+    @apply border-2 border-safety-orange text-safety-orange font-bold px-8 py-4 rounded-sm transition-all duration-300 hover:bg-safety-orange hover:text-white;
+  }
+
+  /* Service Card Hover Effect */
+  .service-card {
+    @apply cursor-pointer transition-all duration-300;
+  }
+
+  .service-card img {
+    @apply rounded-sm grayscale group-hover:grayscale-0 transition duration-300;
+  }
+
+  .service-card h3 {
+    @apply mt-4 text-heading-md font-bold border-b-2 border-transparent group-hover:border-safety-orange inline-block transition-all duration-300;
+  }
+
+  /* Bento Grid Stats */
+  .stat-box-orange {
+    @apply bg-safety-orange text-white p-10 rounded-sm;
+  }
+
+  .stat-box-white {
+    @apply bg-white-smoke text-charcoal p-10 rounded-sm;
+  }
+
+  /* Footer Dark */
+  .footer-dark {
+    @apply bg-charcoal text-white;
+  }
+}
