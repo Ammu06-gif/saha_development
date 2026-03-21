@@ -66,7 +66,7 @@ export const ContactSection: React.FC = () => {
                         <h3 className="text-2xl font-bold text-white mb-8">Get In Touch</h3>
 
                         <div className="space-y-8">
-                            <div className="flex items-center gap-6 group cursor-pointer">
+                            <div className="flex items-center gap-6 group">
                                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 group-hover:border-orange-500/50 group-hover:bg-orange-500/10 transition-all duration-300 shadow-md">
                                     <Phone className="w-6 h-6 text-orange-500" />
                                 </div>
@@ -76,7 +76,7 @@ export const ContactSection: React.FC = () => {
                                 </div>
                             </div>
 
-                            <div className="flex items-center gap-6 group cursor-pointer">
+                            <div className="flex items-center gap-6 group">
                                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 group-hover:border-red-500/50 group-hover:bg-red-500/10 transition-all duration-300 shadow-md">
                                     <Mail className="w-6 h-6 text-red-500" />
                                 </div>
@@ -86,7 +86,7 @@ export const ContactSection: React.FC = () => {
                                 </div>
                             </div>
 
-                            <div className="flex items-center gap-6 group cursor-pointer">
+                            <div className="flex items-center gap-6 group">
                                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 group-hover:border-orange-500/50 group-hover:bg-orange-500/10 transition-all duration-300 shadow-md">
                                     <MapPin className="w-6 h-6 text-orange-500" />
                                 </div>

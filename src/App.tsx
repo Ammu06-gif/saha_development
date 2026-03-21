@@ -1,14 +1,11 @@
 // New Modern Components
 import { ModernHero } from '@/components/ui/modern-hero';
-import { ServiceGrid } from '@/components/ui/service-grid';
 import { BentoStats } from '@/components/ui/bento-stats';
 import { ModernFooter } from '@/components/ui/modern-footer';
+import { ServicesSummary } from '@/components/ui/services-summary';
+import { IndustriesOverview } from '@/components/ui/industries-overview';
 
 // Existing Components (keeping for additional content)
-import { Industries } from '@/components/ui/industries';
-import { SuccessStory } from '@/components/ui/success-story';
-import { MobileManufacturing } from '@/components/ui/mobile-manufacturing';
-import { DieCastingFeature } from '@/components/ui/die-casting-feature';
 import { ClientNetwork } from '@/components/ui/client-network';
 import { ContactSection } from '@/components/ui/contact-section';
 import { AboutSection } from '@/components/ui/about-section';
@@ -29,43 +26,44 @@ function App() {
   ];
 
   return (
-    <div className="bg-white min-h-screen text-charcoal selection:bg-safety-orange selection:text-white">
+    <div className="homepage-theme min-h-screen text-charcoal selection:bg-yellow-300 selection:text-black">
+      <div className="lemonade-glow lemonade-glow--top" aria-hidden="true" />
+      <div className="lemonade-glow lemonade-glow--bottom" aria-hidden="true" />
+      <div className="lemonade-pattern" aria-hidden="true" />
+
       {/* Navigation */}
       <NavBar items={navItems} />
 
       {/* Modern Hero Section with Split Screen Design */}
       <ModernHero />
 
-      {/* Service Grid - 3 Column Layout with Hover Effects */}
-      <ServiceGrid />
+      {/* About Section */}
+      <div className="surface-white">
+        <AboutSection />
+      </div>
+
+      {/* Services */}
+      <div id="services" className="surface-white">
+        <ServicesSummary />
+      </div>
 
       {/* Bento Stats Grid - Asymmetrical Layout */}
       <BentoStats />
 
-      {/* About Section */}
-      <AboutSection />
-
-      <div id="sectors">
-        {/* Industries Section */}
-        <Industries />
-
-        {/* Mobile Manufacturing Section */}
-        <MobileManufacturing />
-
-        {/* Die Casting Section */}
-        <DieCastingFeature />
+      <div id="sectors" className="surface-white">
+        {/* Sectors */}
+        <IndustriesOverview />
       </div>
 
-      <div id="network">
+      <div id="network" className="surface-white">
         {/* Client Network Section */}
         <ClientNetwork />
       </div>
 
-      {/* Success Story */}
-      <SuccessStory />
-
       {/* Contact Section */}
-      <ContactSection />
+      <div id="contact" className="surface-white">
+        <ContactSection />
+      </div>
 
       {/* Modern Footer - Dark with Orange CTA */}
       <ModernFooter />
